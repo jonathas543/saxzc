@@ -1,0 +1,254 @@
+:root{ 
+    font-size: 10px;
+    --main-color: #d3ad7f;
+    --black:#121212;
+    --bg: #010103;
+    --border:0.1rem solid rgba(255, 255, 255, 0.3);
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Luckiest Guy", cursive;
+}
+
+.Config_video{
+    position: fixed;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+
+}
+
+.Config_video video {
+    height: 120%;
+    width: 105%;
+    position: fixed;
+    top: 0;
+}
+.mascara{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.168) 0%,
+        rgba(0, 0, 0, 0.36) 20%,
+        rgba(0,0,0,0.5) 50%,
+        rgba(0, 0, 0, 0.949) 100%
+    );
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: var(--bg);
+    border-bottom: var(--border);
+    width: 100vw;
+
+}
+header section{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 50px;
+    padding: 1.5rem 0;
+    position: relative;
+}
+header section a img{
+    height: 6rem ;
+}
+
+header section nav a{
+    font-family: "Playwrite NZ Guides", cursive;
+    transition: 0.2s linear;
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color:white    
+    
+    
+}
+
+section{
+    padding: 3rem 2rem;
+    margin: 0 auto ;
+    max-width: 1200px;
+}
+
+header section nav a:hover {
+    color: #d3ad7f;
+    border-bottom: 0.1px solid  var(--main-color);
+    padding-bottom: 0.5rem;
+}
+.Texto_Base{
+    font-family: "Playwrite DE SAS", cursive;;
+    min-height: 100vh ;
+    display: flex;
+    align-items: center;
+
+}
+.Texto_Base div {
+    max-width: 60rem;
+}
+.Texto_Base div h3{
+    color: aliceblue;
+    font-size: 6rem;
+    text-transform: uppercase;
+}
+.Texto_Base p{
+    font-family: "Caveat", cursive;
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.952);
+    font-weight: lighter;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+.link {
+    background-color: var(--main-color);
+    cursor: pointer;
+    margin-top: 2rem;
+    display: inline-block;
+    font-size: 1.7rem;
+    color: aliceblue;
+    padding: 1rem 3rem;
+    border: none;
+    transition: 0.3s;
+}
+
+.Texto_Base div a:hover{
+    letter-spacing: 0.1rem;
+}
+.parte_2 h2 {
+    text-align: center;
+    color: aliceblue;
+    text-transform: uppercase;
+    padding-bottom: 3.5rem;
+    font-size: 4rem;
+}
+.parte_2 h2 span{
+    color: var(--main-color);
+}
+
+.parte_2 .tudo_dentro{
+    display: flex;
+    align-items: center;
+    background-color: #000000c6;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    
+}
+.parte_2 .tudo_dentro .iiimg{
+    flex: 1 1 45rem;
+}
+.parte_2 .tudo_dentro .iiimg img{
+    width: 100%;
+}
+
+.parte_2 .tudo_dentro .Textt{
+    flex: 1 1 45rem;
+    padding: 2rem;
+
+}
+.parte_2 .tudo_dentro .Textt h3{
+    
+    font-size: 3rem;
+    color: azure;
+
+}
+
+.parte_2 .tudo_dentro .Textt p{
+    font-family: "Playwrite DE SAS", cursive;
+    font-size: 1.5rem;
+    font-weight: lighter;
+    color: aliceblue;
+    line-height: 1.8 ;
+    padding: 1rem 0;
+}
+.modal{
+    display: flex;
+    flex-direction: column;
+    background-color:transparent;
+    gap:20px;
+    z-index:  4;
+    position: fixed;
+    top: 50%;
+    left: -35%;
+    transform: translate(-50%, -50%);
+    transition: 3s;
+    
+}
+.mascara2{
+    visibility:hidden; 
+    transition: visibility 1s linear;
+    z-index: 3;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.945) 0%,
+        rgba(0, 0, 0, 0.932) 20%,
+        rgba(0, 0, 0, 0.89) 50%,
+        rgba(0, 0, 0, 0.938) 100%
+    );
+   
+}
+.modal h3{
+    text-align: center;
+    color: aliceblue;
+    text-transform: uppercase;
+    padding-bottom: 3.5rem;
+    font-size: 4rem;
+}
+.modal h3 span{
+    color: var(--main-color);
+}
+.Avaliaçoes{
+    display: flex;
+    flex-direction: column;
+    background-color:transparent;
+    gap:20px;
+    z-index:  4;
+    position: fixed;
+    top: 50%;
+    left: -100%;
+    transform: translate(-50%, -50%);
+    transition: 3s;
+    
+}
+.mascara3{
+    visibility:hidden; 
+    transition: visibility 1s linear;
+    z-index: 3;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.945) 0%,
+        rgba(0, 0, 0, 0.932) 20%,
+        rgba(0, 0, 0, 0.89) 50%,
+        rgba(0, 0, 0, 0.938) 100%
+    );
+}
+.buu{
+    position: fixed;
+    top: 50%;
+    right: 2%;
+    background-color: var(--main-color);
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: rgba(240, 248, 255, 0.918);
+    border-radius: 20px;
+    padding: 1rem 1rem;
+    
+}
