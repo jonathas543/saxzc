@@ -1,3 +1,4 @@
+
 :root{ 
     font-size: 10px;
     --main-color: #d3ad7f;
@@ -16,19 +17,15 @@
     font-family: "Luckiest Guy", cursive;
 }
 
-.Config_video{
-    position: fixed;
-    z-index: -1;
-    width: 100%;
-    height: 100%;
-
-}
 
 .Config_video video {
-    height: 120%;
-    width: 105%;
     position: fixed;
     top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
 }
 .mascara{
     width: 100%;
@@ -91,7 +88,10 @@ header section nav a:hover {
     font-family: "Playwrite DE SAS", cursive;;
     min-height: 100vh ;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    flex-grow: 1;
+    flex-basis: 0;
 
 }
 .Texto_Base div {
@@ -244,10 +244,10 @@ header section nav a:hover {
     position: fixed;
     top: 50%;
     right: 2%;
-    background-color: var(--main-color);
+    background-color: transparent;
     cursor: pointer;
     font-size: 1.5rem;
-    color: rgba(240, 248, 255, 0.918);
+    color: rgba(255, 255, 255, 0.918);
     border-radius: 20px;
     padding: 1rem 1rem;
     
